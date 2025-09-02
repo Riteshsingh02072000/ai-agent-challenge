@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+debug_out.csv
+debug_expected.csv
